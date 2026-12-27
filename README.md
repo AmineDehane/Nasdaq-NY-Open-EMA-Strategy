@@ -1,0 +1,1 @@
+# Nasdaq-NY-Open-EMA-Strategy
